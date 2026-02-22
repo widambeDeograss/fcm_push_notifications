@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "969627541712",
+    "project_id": "fcm-notifications-7be51",
+    "storage_bucket": "fcm-notifications-7be51.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969627541712:android:72fd64cc12129815087ed5",
+        "android_client_info": {
+          "package_name": "com.imarasystems.fcm_push_notifications"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVBCCndv4K0GJakzSZF4FQG3G94T_-Ims"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
